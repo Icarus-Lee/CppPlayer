@@ -1,0 +1,32 @@
+CompileFlags:
+  Add:
+    - --target=x86_64-w64-windows-gnu
+
+# - -std=c++14
+# - -nobuiltininc
+# - -isystem
+# - C:/msys64/mingw64/include/c++/13.2.0
+# - -isystem
+# - C:/msys64/mingw64/include
+# - -isystem
+# - C:/msys64/mingw64/lib/gcc/x86_64-w64-mingw32/13.2.0/include
+
+# - -D__builtin_ia32_bsrsi=_bit_scan_reverse
+# - -D__builtin_ia32_bsrdi=_bit_scan_reverse64
+# - -fms-extensions
+# - -fms-compatibility
+
+# - -isystem
+# - D:/vcpkg/packages/ffmpeg_x64-windows/include
+# - -isystem
+# - D:/vcpkg/buildtrees/sdl2/x64-windows-dbg/include
+# - -isystem
+# - D:/vcpkg/buildtrees/sdl2/x64-windows-dbg/include-config-debug/SDL2
+# - -isystem
+# - D:/vcpkg/buildtrees/sdl2/x64-windows-rel/include
+# - -isystem
+# - D:/vcpkg/buildtrees/sdl2/x64-windows-rel/include/SDL2
+# - -isystem
+# - D:/vcpkg/buildtrees/sdl2/x64-windows-rel/include-config-release/SDL2
+# - -isystem
+# - D:/vcpkg/packages/sdl2_x64-windows/include/SDL2

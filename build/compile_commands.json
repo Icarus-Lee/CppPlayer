@@ -1,0 +1,44 @@
+[
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\main.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\main.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\main.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\main.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\core\\Demuxer.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\core\\Demuxer.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\core\\Demuxer.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\core\\Demuxer.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\core\\VideoDecoder.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\core\\VideoDecoder.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\core\\VideoDecoder.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\core\\VideoDecoder.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\core\\AudioDecoder.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\core\\AudioDecoder.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\core\\AudioDecoder.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\core\\AudioDecoder.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\render\\VideoRender.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\render\\VideoRender.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\render\\VideoRender.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\render\\VideoRender.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\render\\AudioOutput.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\render\\AudioOutput.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\render\\AudioOutput.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\render\\AudioOutput.cpp.obj"
+},
+{
+  "directory": "D:/Files/CppProject/PlayerProject/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -ID:/Files/CppProject/PlayerProject/src -isystem D:/vcpkg/installed/x64-windows/include -isystem D:/vcpkg/installed/x64-windows/include/SDL2 -std=gnu++17 -o CMakeFiles\\GeekPlayer.dir\\src\\sync\\AVSync.cpp.obj -c D:\\Files\\CppProject\\PlayerProject\\src\\sync\\AVSync.cpp",
+  "file": "D:\\Files\\CppProject\\PlayerProject\\src\\sync\\AVSync.cpp",
+  "output": "CMakeFiles\\GeekPlayer.dir\\src\\sync\\AVSync.cpp.obj"
+}
+]

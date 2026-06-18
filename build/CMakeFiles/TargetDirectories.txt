@@ -1,0 +1,3 @@
+D:/Files/CppProject/PlayerProject/build/CMakeFiles/GeekPlayer.dir
+D:/Files/CppProject/PlayerProject/build/CMakeFiles/edit_cache.dir
+D:/Files/CppProject/PlayerProject/build/CMakeFiles/rebuild_cache.dir
